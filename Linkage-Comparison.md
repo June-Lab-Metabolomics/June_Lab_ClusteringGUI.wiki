@@ -4,6 +4,6 @@
 
 ### Options
 
-<strong>1.</strong> Compare two linkage functions
-2. Compare three linkage functions
-3. Compare all four linkage functions
+<strong>1.</strong> Compare two linkage functions<br>
+<strong>2.</strong> Compare three linkage functions<br>
+<strong>3.</strong> Compare all four linkage functions
