@@ -1,5 +1,5 @@
 # Minimum Spanning Trees
-Minimum spanning tree analysis or MST as I will refer to it in the remainder of this documentation allows the user validate the optimal number of clusters for a given data set.
+Minimum spanning tree analysis or MST as I will refer to it in the remainder of this documentation allows the user to validate the optimal number of clusters for a given data set.
 
 ### Functionality
 This button is capable of taking a data set with N-metabolites and determining the optimal clustering for that particular data set. This button combined with Ensemble clustering allow the user to either determine the appropriate number of clusters to select for ensemble clustering or the appropriate number of clusters to select on a chosen clustergram following validation. Currently, MST relies on a validation index of the compactness divided by the separation to determine the appropriate number of clusters. Further, the the chosen MST algorithm (scipy.org) uses the Kruskal's algorithm to determine the MST. 
