@@ -1,3 +1,0 @@
-# Validity Indices
-
-## THIS IS CURRENTLY UNDER DEVELOPMENT
