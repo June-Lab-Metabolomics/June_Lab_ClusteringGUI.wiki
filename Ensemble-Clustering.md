@@ -1,4 +1,9 @@
 # Ensemble Clustering
+Ensemble clustering is the crown jewel of this clustering GUI. Using this button the user can confidently and rapidly go from an original data set to a validated clustering solution. Currently, this button incorporates three linkage functions (single, average, and complete) and four distances measures (euclidean, squared euclidean, cosine, and chebyshev) to perform the ensemble clustering. **Coming Soon**: Ensemble clustering will validate the appropriate number of clusters through Minimum spanning tree analysis and validation and use the result to correctly select the number of clusters for creation of the co-occurrence matrix.
+### Functionality
+As mentioned above currently there are 12 clusterings used to create the ensemble clustering. However, if you would like to add to this you can by going into the GUIUtils.py function and updating the linkageList and distList under the ensembleClustering function. The Scipy library offers four linkage functions and a wide variety of distance measures to choose from any and all of these are available to the user and can be used to create their wanted clustering parameters. 
+**NOTE:** Ward only allows the use of the euclidean distance measure. 
+
 ## Available Linkage Functions and Distance Measures
 ### Linkage Functions
 * Single
@@ -6,12 +11,11 @@
 * Average
 * Ward
 
-### Current Distance Measures
+### Distance Measures
 * Euclidean
 * Squared Euclidean
 * Cosine
 * Chebyshev
-### Other Available Distance Measures*
 * Minkowski
 * Cityblock
 * Standardized Euclidean
